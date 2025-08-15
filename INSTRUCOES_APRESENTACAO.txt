@@ -1,0 +1,53 @@
+===========================================
+    EXTRATIFICADOR - INSTRUÇÕES DE USO
+===========================================
+
+📁 ARQUIVOS PARA APRESENTAÇÃO:
+- extratificador_final.exe (executável principal)
+- medidas.json (dados salvos - se existir)
+
+🚀 COMO EXECUTAR:
+1. Duplo clique no arquivo "extratificador_final.exe"
+2. Ou abra o terminal e digite: .\extratificador_final.exe
+
+📋 FUNCIONALIDADES DEMONSTRADAS:
+
+DIA 1 - CADASTRO BASE:
+- Digite códigos e valores no formato: 1301 192
+- Exemplo: 1301 192, 1302 186, 1303 189
+- Digite 'fim' para encerrar
+- Salva automaticamente em medidas.json
+
+DIAS 2-6 - CÁLCULO COM DESCONTO:
+- Dia 2: Códigos 1310-1318 (desconto 5cm)
+- Dia 3: Códigos 1319-1327 (desconto 5cm)  
+- Dia 4: Códigos 1301-1309 (desconto 7cm)
+- Dia 5: Códigos 1310-1318 (desconto 7cm)
+- Dia 6: Códigos 1319-1327 (desconto 7cm)
+
+💡 DICAS PARA APRESENTAÇÃO:
+
+1. PRIMEIRA EXECUÇÃO:
+   - Escolha "1" para cadastrar medidas base
+   - Digite alguns códigos de exemplo (1301-1327)
+   - Digite 'fim' para salvar
+
+2. DEMONSTRAÇÃO DOS DIAS:
+   - Execute novamente e escolha dias 2-6
+   - Mostre como cada dia filtra códigos diferentes
+   - Demonstre os descontos aplicados
+
+3. PONTOS DESTACADOS:
+   - Interface intuitiva
+   - Filtragem automática por dia
+   - Cálculo correto de descontos
+   - Persistência de dados
+   - Ordenação numérica dos códigos
+
+🔧 CARACTERÍSTICAS TÉCNICAS:
+- Desenvolvido em Go
+- Estrutura modular e organizada
+- Tratamento de erros robusto
+- Executável independente (não precisa de instalação)
+
+===========================================
